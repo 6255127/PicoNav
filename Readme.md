@@ -1,4 +1,10 @@
 # PicoNav
+![Platform](https://img.shields.io/badge/Platform-Raspberry%20Pi%20Pico-red)
+![Language](https://img.shields.io/badge/Language-C%2B%2B-blue)
+![CAD](https://img.shields.io/badge/CAD-Onshape-orange)
+![Status](https://img.shields.io/badge/Status-In%20Development-yellow)
+
+[CAD design ](https://cad.onshape.com/documents/691eec64c1d640c89740fbd9/w/350c37ef7693d5af9a8f9a4c/e/a13e511df7be747c2fcfc565)
 
 A small handheld GPS I'm building with a Raspberry Pi Pico. It has a touch screen, a compass, a barometer, an SD card for logging, and a LoRa radio to send my position to a second module or my mobile phone.
 

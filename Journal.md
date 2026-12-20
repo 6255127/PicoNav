@@ -3,7 +3,7 @@ title: "PicoNav"
 github: "https://github.com/6255127/PicoNav"
 description: "A advanced portable  GPS system"
 created_at: "2026-12-08"
-total_time: "10h"
+total_time: "13h"
 ---
 
 # December 8, 2026: Schematic
@@ -53,3 +53,13 @@ Completed the firmware
 for this i used A lot of the stuff from the internet and other a similar project on github, i initially started this project as a completely my own idea but while research for firmware for this project i found a similar project also. And i also used AI for the firmware for debugging and for a few problems i could not resolve on mu own
 
 **Total time spent: 2h**
+
+# December 20, 2026: V2
+<!-- fabricate:entry 7098 -->
+
+My project didn't get approved for T3 so i had to simplify it and remove many components to get the budget under control.
+I did not want to downgrade everything so i just added a new folder as V2 and made all the changes there.
+Making it was not that hard , For schematic i just copied the previous Schematic and removed all the components and same for pcb however io had to reroute and make the PCB smaller and then made the 3d model again.
+![](https://fabricate.hackclub-assets.com/35785d78d7d98e6b582fdcfe51f3bc7dec910e194880c6131150aaa1a3294b81/image-png/Screenshot%202026-12-20%20203648.png)
+
+**Total time spent: 3h**

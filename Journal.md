@@ -3,7 +3,7 @@ title: "PicoNav"
 github: "https://github.com/6255127/PicoNav"
 description: "A advanced portable  GPS system"
 created_at: "2026-12-08"
-total_time: "13h"
+total_time: "14h"
 ---
 
 # December 8, 2026: Schematic
@@ -63,3 +63,13 @@ Making it was not that hard , For schematic i just copied the previous Schematic
 ![](https://fabricate.hackclub-assets.com/35785d78d7d98e6b582fdcfe51f3bc7dec910e194880c6131150aaa1a3294b81/image-png/Screenshot%202026-12-20%20203648.png)
 
 **Total time spent: 3h**
+
+# December 21, 2026: 3d Case
+<!-- fabricate:entry 7230 -->
+
+For qualifying for tier 3 i designed a 3d case for my project. It has a case and a translucent cover and cut-outs for usb and antenna. I laso fixed my repo and removed the previous version.
+![](https://fabricate.hackclub-assets.com/5def2b5922d666d9c8c02e0c1cf93bf079cea67d09d9bcc98c1dd71cf720e095/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/89ca622509ec04139cbee40568b2ede54752c0154d514fa9b5601e25c6385998/image-png/Screenshot%202026-12-21%20145304.png)
+
+**Total time spent: 1h**

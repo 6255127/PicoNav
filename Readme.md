@@ -87,43 +87,37 @@ Initially i was planning to use another acrylic sheet as backplate but then i re
 
 ## BOM
 
-| Ref | Part | Notes | Qty | Unit $ | Total $ | Link |
-|---|---|---|---|---|---|---|
-| U1 | Raspberry Pi Pico | RP2040 board | 1 | 4.50 | 4.50 | [search](https://www.aliexpress.com/wholesale?SearchText=Raspberry+Pi+Pico+RP2040+with+header) |
-| - | Female header 1x20 2.54mm | sockets for the Pico (2 rows) | 2 | 0.50 | 1.00 | [search](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x20) |
-| U2 | E22-900T22D LoRa module | UART version. Frequency band must be legal where you live | 1 | 14.00 | 14.00 | [search](https://www.aliexpress.com/wholesale?SearchText=E22-900T22D+LoRa+module) |
-| - | Female header 1x7 2.54mm | for U2 (M0 M1 RXD TXD AUX VCC GND) | 1 | 0.30 | 0.30 | [search](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x7) |
-| - | LoRa antenna |  | 1 | 2.00 | 2.00 | [search](https://www.aliexpress.com/wholesale?SearchText=915MHz+SMA+LoRa+antenna) |
-| J2 | GPS module NEO-6M | With active antenna and cable (check the antenna is included) | 1 | 7.00 | 7.00 | [search](https://www.aliexpress.com/wholesale?SearchText=NEO-6M+GPS+module+with+antenna) |
-| - | Female header 1x4 2.54mm | for J2 | 1 | 0.30 | 0.30 | [search](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x4) |
-| J3 | QMC5883L compass module | I2C. Some "HMC5883L" boards are really QMC | 1 | 2.00 | 2.00 | [search](https://www.aliexpress.com/wholesale?SearchText=QMC5883L+compass+module) |
-| - | Female header 1x5 2.54mm | for J3 | 1 | 0.30 | 0.30 | [search](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x5) |
-| J4 | BMP280 barometer module | I2C. 3.3V version | 1 | 1.50 | 1.50 | [search](https://www.aliexpress.com/wholesale?SearchText=BMP280+3.3V+module) |
-| - | Female header 1x6 2.54mm | for J4 | 1 | 0.30 | 0.30 | [search](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x6) |
-| J5 | ILI9341 2.8 in SPI screen with XPT2046 touch | 14 pin | 1 | 9.00 | 9.00 | [search](https://www.aliexpress.com/wholesale?SearchText=ILI9341+2.8+inch+SPI+touch+screen) |
-| - | Female header 1x14 2.54mm | for J5 | 1 | 0.60 | 0.60 | [search](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x14) |
-| J8 | microSD SPI module | 6 pin | 1 | 1.00 | 1.00 | [search](https://www.aliexpress.com/wholesale?SearchText=micro+SD+SPI+module) |
-| - | Female header 1x6 2.54mm | for J8 | 1 | 0.30 | 0.30 | [search](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x6) |
-| - | microSD / TF card | 16 to 32 GB. FAT32 | 1 | 5.00 | 5.00 | [search](https://www.aliexpress.com/wholesale?SearchText=micro+SD+card+16GB) |
-| J1 | JST connector for the battery | 2 pin. Match the battery plug | 1 | 0.30 | 0.30 | [search](https://www.aliexpress.com/wholesale?SearchText=JST+PH+2.0+2+pin+connector) |
-| - | LiPo battery | 1500 to 2000 mAh with JST plug | 1 | 6.00 | 6.00 | [search](https://www.aliexpress.com/wholesale?SearchText=3.7V+LiPo+2000mAh+JST) |
-| SW1 | Slide switch | Power on/off | 1 | 0.30 | 0.30 | [search](https://www.aliexpress.com/wholesale?SearchText=SS12D00+slide+switch) |
-| D1 | 1N5819 Schottky diode | Battery to VSYS | 1 | 0.10 | 0.10 | [search](https://www.aliexpress.com/wholesale?SearchText=1N5819+diode) |
-| R1 R2 | Resistor 100k | Battery divider. 1/4 W | 2 | 0.05 | 0.10 | [search](https://www.aliexpress.com/wholesale?SearchText=100k+ohm+resistor+1%2F4W) |
-| C1 | Capacitor 100nF | Ceramic. Battery divider | 1 | 0.05 | 0.05 | [search](https://www.aliexpress.com/wholesale?SearchText=100nF+ceramic+capacitor) |
-| C3 | Capacitor 100nF | Ceramic. LoRa 3V3 | 1 | 0.05 | 0.05 | [search](https://www.aliexpress.com/wholesale?SearchText=100nF+ceramic+capacitor) |
-| C2 | Capacitor 10uF 16V | Electrolytic. LoRa 3V3 | 1 | 0.10 | 0.10 | [search](https://www.aliexpress.com/wholesale?SearchText=10uF+16V+electrolytic+capacitor) |
-| H1-H8 | M3 standoff | About 10 to 12 mm. Check clearance | 8 | 0.25 | 2.00 | [search](https://www.aliexpress.com/wholesale?SearchText=M3+standoff+10mm) |
-| - | M3 screw | 16 for 8 spacers. Plastic near the compass | 16 | 0.10 | 1.60 | [search](https://www.aliexpress.com/wholesale?SearchText=M3+nylon+screw) |
-| - | PCB | Main board (KiCad). Maker sells 5, the spare is the back plate | 1 | 5.00 | 5.00 | [search](https://jlcpcb.com) |
-| - | Hookup wire / solder / heat shrink | Misc | 1 | 2.00 | 2.00 | [search](https://www.aliexpress.com/wholesale?SearchText=hookup+wire+kit) |
-| - | Battery charger (TP4056 board or outside charger) | There is no charger on the PCB | 1 | 1.00 | 1.00 | [search](https://www.aliexpress.com/wholesale?SearchText=TP4056+charging+module+type+c) |
-| - | PCB back plate | Spare board from the same batch, no extra cost | 1 | 0.00 | 0.00 | [search](https://jlcpcb.com) |
-| - | 3D printed case | Optional. Current design is an open stack, no case | 1 | 3.00 | 3.00 | [search](https://www.aliexpress.com/wholesale?SearchText=PETG+filament+1kg) |
-| - | M3 heat-set inserts | Optional, only for a printed case | 8 | 0.10 | 0.80 | [search](https://www.aliexpress.com/wholesale?SearchText=M3+heat+set+inserts) |
-| - | M3 screw for case | Optional, only for a printed case | 8 | 0.10 | 0.80 | [search](https://www.aliexpress.com/wholesale?SearchText=M3+screw+8mm) |
-| - | Antenna extension / SMA bulkhead | Optional, only for a printed case | 1 | 2.00 | 2.00 | [search](https://www.aliexpress.com/wholesale?SearchText=SMA+female+bulkhead+pigtail) |
-| | **TOTAL** | | | | **74.30** | |
+| Ref | Part | Notes | Qty | Unit USD | Total USD | Link | Ownership |
+|---|---|---|---:|---:|---:|---|---|
+| U1 | Raspberry Pi Pico | RP2040 board | 1 | 4.50 | 4.50 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=Raspberry+Pi+Pico+RP2040+with+header) | NO |
+| - | Female header 1x20 | Sockets for Pico | 2 | 0.00 | 0.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x20) | YES |
+| U2 | E22-900T22D LoRa module | UART version | 1 | 8.00 | 8.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=E22-900T22D+LoRa+module) | NO |
+| - | Female header 1x7 | For U2 | 1 | 0.00 | 0.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x7) | YES |
+| - | LoRa antenna | | 1 | 5.00 | 5.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=915MHz+SMA+LoRa+antenna) | NO |
+| J2 | GPS module NEO-6M | Active antenna and cable | 1 | 5.00 | 5.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=NEO-6M+GPS+module+with+antenna) | NO |
+| - | Female header 1x4 | For J2 | 1 | 0.00 | 0.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x4) | YES |
+| J3 | QMC5883L compass module | I2C | 1 | 4.00 | 4.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=QMC5883L+compass+module) | NO |
+| - | Female header 1x5 | For J3 | 1 | 0.00 | 0.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x5) | YES |
+| J4 | BMP280 barometer module | I2C 3.3V | 1 | 4.00 | 4.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=BMP280+3.3V+module) | NO |
+| - | Female header 1x6 | For J4 | 1 | 0.00 | 0.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x6) | YES |
+| J5 | ILI9341 2.8 in SPI screen with XPT2046 touch | 14 pin | 1 | 8.00 | 8.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=ILI9341+2.8+inch+SPI+touch+screen) | NO |
+| - | Female header 1x14 | For J5 | 1 | 0.00 | 0.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x14) | YES |
+| J8 | microSD SPI module | 6 pin | 1 | 0.00 | 0.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=micro+SD+SPI+module) | YES |
+| - | Female header 1x6 | For J8 | 1 | 0.00 | 0.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x6) | YES |
+| - | microSD / TF card | 16–32 GB | 1 | 0.00 | 0.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=micro+SD+card+16GB) | YES |
+| J1 | JST battery connector | 2 pin | 1 | 0.00 | 0.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=JST+PH+2.0+2+pin+connector) | YES |
+| SW1 | Slide switch | Power on/off | 1 | 0.30 | 0.30 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=SS12D00+slide+switch) | NO |
+| D1 | 1N5819 Schottky diode | Battery to VSYS | 1 | 0.00 | 0.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=1N5819+diode) | YES |
+| R1 R2 | Resistor 100k | Battery divider | 2 | 0.00 | 0.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=100k+ohm+resistor+1%2F4W) | YES |
+| C1 | Capacitor 100nF | Ceramic | 1 | 0.00 | 0.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=100nF+ceramic+capacitor) | YES |
+| C3 | Capacitor 100nF | Ceramic | 1 | 0.00 | 0.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=100nF+ceramic+capacitor) | YES |
+| C2 | Capacitor 10uF 16V | Electrolytic | 1 | 0.00 | 0.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=10uF+16V+electrolytic+capacitor) | YES |
+| H1-H8 | M3 standoff | 10–12 mm | 8 | 0.25 | 2.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=M3+standoff+10mm) | NO |
+| - | M3 screw | 16 for 8 spacers | 16 | 0.00 | 0.00 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=M3+nylon+screw) | YES |
+| - | PCB | Main board (KiCad) | 1 | 10.00 | 10.00 | [JLCPCB](https://jlcpcb.com) | NO |
+| - | 3D printing | Print Legion | 1 | 8.00 | 8.00 | [Print Legion](https://printlegion.hackclub.com/) | NO |
+
+**TOTAL: $54.80 USD**
 
 ## Credits
 

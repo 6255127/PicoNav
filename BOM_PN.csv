@@ -4,7 +4,7 @@ U1,Raspberry Pi Pico,RP2040 board,1,4.50,4.50,https://www.aliexpress.com/wholesa
 U2,E22-900T22D LoRa module,UART version,1,8.00,8.00,https://www.aliexpress.com/wholesale?SearchText=E22-900T22D+LoRa+module,NO
 -,Female header 1x7 2.54mm,For U2,1,0.00,0.00,https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x7,YES
 -,LoRa antenna,,1,5.00,5.00,https://www.aliexpress.com/wholesale?SearchText=915MHz+SMA+LoRa+antenna,NO
-J2,GPS module NEO-6M,With active antenna and cable,1,6.00,6.00,https://www.aliexpress.com/wholesale?SearchText=NEO-6M+GPS+module+with+antenna,NO
+J2,GPS module NEO-6M,With active antenna and cable,1,5.00,5.00,https://www.aliexpress.com/wholesale?SearchText=NEO-6M+GPS+module+with+antenna,NO
 -,Female header 1x4 2.54mm,For J2,1,0.00,0.00,https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x4,YES
 J3,QMC5883L compass module,I2C,1,4.00,4.00,https://www.aliexpress.com/wholesale?SearchText=QMC5883L+compass+module,NO
 -,Female header 1x5 2.54mm,For J3,1,0.00,0.00,https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x5,YES
@@ -12,12 +12,12 @@ J4,BMP280 barometer module,I2C 3.3V,1,4.00,4.00,https://www.aliexpress.com/whole
 -,Female header 1x6 2.54mm,For J4,1,0.00,0.00,https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x6,YES
 J5,ILI9341 2.8 in SPI screen with XPT2046 touch,14 pin,1,8.00,8.00,https://www.aliexpress.com/wholesale?SearchText=ILI9341+2.8+inch+SPI+touch+screen,NO
 -,Female header 1x14 2.54mm,For J5,1,0.00,0.00,https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x14,YES
-J8,microSD SPI module,6 pin,1,1.00,1.00,https://www.aliexpress.com/wholesale?SearchText=micro+SD+SPI+module,NO
+J8,microSD SPI module,6 pin,1,0.00,0.00,https://www.aliexpress.com/wholesale?SearchText=micro+SD+SPI+module,YES
 -,Female header 1x6 2.54mm,For J8,1,0.00,0.00,https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x6,YES
 -,microSD / TF card,16 to 32 GB,1,0.00,0.00,https://www.aliexpress.com/wholesale?SearchText=micro+SD+card+16GB,YES
 J1,JST connector for battery,2 pin,1,0.00,0.00,https://www.aliexpress.com/wholesale?SearchText=JST+PH+2.0+2+pin+connector,YES
 SW1,Slide switch,Power on/off,1,0.30,0.30,https://www.aliexpress.com/wholesale?SearchText=SS12D00+slide+switch,NO
-D1,1N5819 Schottky diode,Battery to VSYS,1,0.10,0.10,https://www.aliexpress.com/wholesale?SearchText=1N5819+diode,NO
+D1,1N5819 Schottky diode,Battery to VSYS,1,0.00,0.00,https://www.aliexpress.com/wholesale?SearchText=1N5819+diode,YES
 R1 R2,Resistor 100k,Battery divider,2,0.00,0.00,https://www.aliexpress.com/wholesale?SearchText=100k+ohm+resistor+1%2F4W,YES
 C1,Capacitor 100nF,Ceramic,1,0.00,0.00,https://www.aliexpress.com/wholesale?SearchText=100nF+ceramic+capacitor,YES
 C3,Capacitor 100nF,Ceramic,1,0.00,0.00,https://www.aliexpress.com/wholesale?SearchText=100nF+ceramic+capacitor,YES
@@ -25,4 +25,5 @@ C2,Capacitor 10uF 16V,Electrolytic,1,0.00,0.00,https://www.aliexpress.com/wholes
 H1-H8,M3 standoff,10 to 12 mm,8,0.25,2.00,https://www.aliexpress.com/wholesale?SearchText=M3+standoff+10mm,NO
 -,M3 screw,16 for 8 spacers,16,0.00,0.00,https://www.aliexpress.com/wholesale?SearchText=M3+nylon+screw,YES
 -,PCB,Main board (KiCad),1,10.00,10.00,https://jlcpcb.com,NO
--,3D printing,Print Legion,1,10.00,10.00,https://printlegion.hackclub.com/,NO
+-,3D printing,Print Legion,1,8.00,8.00,https://printlegion.hackclub.com/,NO
+,,,,,,,TOTAL,54.80
